@@ -1,4 +1,4 @@
-# Intended Audience
+
 From conducting interviews with the intended audience, a couple of insights emerged about their particular characteristics, lifestyle, and preferences. One target user interestingly was relatively good at making time to catch up with friends. The only time he had difficulty was when there were geographical constraints. However, he did very much agree that some aspects he likes about food is “being able to share it with people” and he “enjoy[s] going out to get food as a social gathering”; he even stated that “going on dates often involves food” which was an aspect of food that he liked. He also stated that it is difficult to make a decision on where to eat because “there is a lot of back and forth about what to eat; I feel like there are a lot of options and not a lot of options at the same time”. This is an aspect that this system will aim to explore and help resolve for its users.
 
 In general the characteristics that the intended audience will compose of at this stage of the process include:
