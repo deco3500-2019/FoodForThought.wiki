@@ -9,12 +9,12 @@ Annoying Food Habits:
 
 
 Brownie Tray:
-https://github.com/deco3500-2019/FoodForThought/blob/master/Picture2.png
+![]https://github.com/deco3500-2019/FoodForThought/blob/master/Picture2.png
 
 
 
 Light up Centre Piece:
-https://github.com/deco3500-2019/FoodForThought/blob/master/Picture3.png
+![]https://github.com/deco3500-2019/FoodForThought/blob/master/Picture3.png
 
 
 
