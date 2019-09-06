@@ -2,6 +2,15 @@
 This proposal will outline a domain/problem space to be investigated from the team, Food for Thought. It will describe the space and the design opportunity that has been discovered from the domain research conducted. The intended audience and some existing systems that have been attempted to solve the space will be discussed and critiqued. An outline of the team and their strengths will also be included to show what the team and each individual can bring to the proposed project. Finally the team and the project itself will be examined using the SCORE analysis.
 
 # Domain/Problem Space
+Friendships are an important thing in today’s society. However, due to conflicting commitments and lack of availability, friends are unable to see each other as often as they would like. According to Professor Ayelet Fishbach, people who ate together experience higher rates of trust and closeness. Also from a team of social science experts at the University of Chicago,  people who eat the same food together are likely to build stronger relationships. 
+
+Thus the problem space that the team will be investigating will be trying to bring people together with food.  Below are some other research that was conducted and collated:
+
+* “Professor Ayelet Fishbach published a study in the Journal of Consumer Psychology that recently showed colleagues who ate similar foods together experienced higher rates of trust and closeness than those who ate alone. “People tend to think that they use logic to make decisions, and they are largely unaware that food preferences can influence their thinking,” she wrote. “On a very basic level, food can be used strategically to help people work together and build trust.” (La Belle Assiette - Blog. 2019)
+* The Joy of Food:  This is about how cooking brings people together. Not necessarily relevant to what we’re exploring because we’re not covering cooking, but it might be relevant.. (Anon, 2019).
+* “a team of social science experts at the University of Chicago: If you're eating the same food as someone you're doing business with, you're more likely to establish a rapport with that person than if you were eating different foods” (From the Grapevine, 2019)
+* “The Big Lunch - an idea from the Eden Project made possible by the Big Lottery Fund - worked with the University of Oxford’s Professor of Psychology, Robin Dunbar, on the study, which aimed to shine a light on the UK’s mealtimes and how often we eat with others. Researchers found that people who eat socially are more likely to feel better about themselves and have a wider social network capable of providing social and emotional support.” (University of Oxford, 2017)
+* “I’m concerned that Americans are losing that place of meeting. There are very few times we can be more intimate as to share food together.” -Maya Angelou (The Scramble, 2019)
 
 
 # Design Opportunities
