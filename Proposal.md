@@ -187,4 +187,23 @@ Responses to this domain and project prototype may vary. This could be based on 
 
 # Citations
 
+Anon, (2019). [online] Available at: https://www.nationalgeographic.com/foodfeatures/joy-of-food/ [Accessed 3 Sep. 2019].
+
+Eventbrite. (n.d.). Retrieved August 2019, from Eventbrite website: https://www.eventbrite.com.au
+
+From the Grapevine. (2018). Science confirms it: Food really does bring us together. [online] Available at: https://www.fromthegrapevine.com/lifestyle/business-dinner-ordering-same-meal-promotes-trust-study [Accessed 4 Sep. 2019].
+
+How-to: Manage your tasks with Evernote. (n.d.). Retrieved  August 2019, from Evernote Help & Learning website: http://help.evernote.com/hc/en-us/articles/210178098-How-to-Manage-your-tasks-with-Evernote
+
+La Belle Assiette - Blog. (2019). Why does food bring people together? - La Belle Assiette - Blog. [online] Available at: https://labelleassiette.co.uk/blog/food-bring-people-together/ [Accessed 28 Aug. 2019].
+
+Ox.ac.uk. (2017). Social eating connects communities | University of Oxford. [online] Available at: http://www.ox.ac.uk/news/2017-03-16-social-eating-connects-communities [Accessed 1 Sep. 2019].
+
+The Scramble. (2019). How Food Brings Us Together. [online] Available at: https://www.thescramble.com/family-dinner/food-brings-us-together/ [Accessed 3 Sep. 2019].
+
+TRANSFORM HEALTH. (n.d.). Food and its Power in Bringing People Together - TRANSFORM HEALTH. [online] Available at: https://www.transformhealth.com.au/uncategorized/food-power-bringing-people-together/ [Accessed 1 Sep. 2019].
+
+UberEats is using AI to recommend restaurants and menu items, optimize deliveries. (2018, October 23). Retrieved August 2019, from VentureBeat website: https://venturebeat.com/2018/10/23/ubereats-is-using-ai-to-predict-the-incremental-value-a-restaurant-can-bring-to-the-platform/
+
+Yelp. (n.d.). Retrieved August 2019, from Yelp website: https://www.yelp.com/
 
