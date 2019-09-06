@@ -103,19 +103,15 @@ Gender: Male
 As there are really no actual attempts made at producing this space, there will be three existing attempts that combine all of these. Each of the following systems give an idea of what we are attempting to achieve and implement.
 
 The first is the EventBrite application which gets users to make, plan and find events that suit their time and location. Our approach will offer a better scenario then this as we will provide a space in which users are randomly given a venue of the meeting itself rather than having them to decide. 
-Eventbrite. (n.d.). Retrieved 6 September 2019, from Eventbrite website: https://www.eventbrite.com.au
 
 The next application focuses on the time management side of things, which is an area that the team is trying to accomplish. An application that does this is the Evernote app. This application is designed for note taking, organizing, task lists, and archiving. All these incorporate how users can manage time. In terms of the proposed system, this will use the areas that should take the most time and eliminate this by incorporating a simple calendar and reminders so that users don’t forget a meeting they are going to.  
 
-How-to: Manage your tasks with Evernote. (n.d.). Retrieved 6 September 2019, from Evernote Help & Learning website: http://help.evernote.com/hc/en-us/articles/210178098-How-to-Manage-your-tasks-with-Evernote
 
 Another application the group found that provided good insight into food in a social context was that of ‘Yelp’. Yelp is often described as a social media for food. However, it is most used as a restaurant/ food review tool. This provides users with an opportunity to not only share their experiences with other like-minded individuals, but also find out new and exciting places to eat (or not-so good places to go). Yelp provides users is a number of tools, and will mainly focus on your specific area if required. It is a good way to share good and bad experiences with people, and is useful when deciding on venues to eat at. Similar to what this concept is attempting to achieve.
 
-Yelp. (n.d.). Retrieved 6 September 2019, from Yelp website: https://www.yelp.com/
 
 In an interview conducted by a team member, the question was asked, “Can you think of anything that would help this decision making?” [referring to the difficulty when choosing somewhere to eat with friends]. One user’s response was:  “Not really; Maybe a list of food options in my area by like category; Fast food, cafe, etc; Expensive, cheap; Like UberEats but not for delivery”. From this one aspect of the UberEats application that is similar to what the team envisions is the categorisation of food that they display to users. According to Chen Peng, head of data science at UberEats, “Analytics has played a critical role in driving the growth of the business,” he said. “We have been using ranking algorithms to tailor the content of the app — for example, menu items and restaurants.  From this, the team could use this ranking algorithm as inspiration to try and develop this further. 
 
-UberEats is using AI to recommend restaurants and menu items, optimize deliveries. (2018, October 23). Retrieved 6 September 2019, from VentureBeat website: https://venturebeat.com/2018/10/23/ubereats-is-using-ai-to-predict-the-incremental-value-a-restaurant-can-bring-to-the-platform/
 
 
 
@@ -185,5 +181,7 @@ There are many options available to the group when working on this concept. Much
 
 ## Responses
 Responses to this domain and project prototype may vary. This could be based on a number of factors. While our target audience is based on a younger audience, food can encompass a large amount of people. This may make many different types of people interested, however, may find they do not like it in the end. This could leave responses varying quite differently. As this is intended for a younger audience, and that who is more unorganised, this should assist groups and individuals in a number of different ways. This could include things from dates through to group meet-ups. The prototype selecting a decent place to eat however could provide positive and negative responses. It could also provide difficulties based on time and location, as this may only be used in places with a wider variety of places to eat/ go to, rather than a rural area which has very little options.
+
+# Citations
 
 
