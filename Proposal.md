@@ -12,16 +12,19 @@ To begin and in the teams earlier presentation to peers, some ideas were thrown 
 
 As none of these concepts gained traction, the team decided to take an approach that was called the “5 whys”. This approach gained a heap of ideas that were good and also bad. Below are some images displaying how some of the ideas were all generated.
 
-Annoying Food Habits:
+**Annoying Food Habits:**
+
 ![](https://github.com/deco3500-2019/FoodForThought/blob/master/Picture1.png)
 
 
-Brownie Tray:
+**Brownie Tray:**
+
 ![](https://github.com/deco3500-2019/FoodForThought/blob/master/Picture2.png)
 
 
 
-Light up Centre Piece:
+**Light up Centre Piece:**
+
 ![](https://github.com/deco3500-2019/FoodForThought/blob/master/Picture3.png)
 
 
