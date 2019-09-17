@@ -11,6 +11,7 @@ We have decided on a prototype properly and figured out the general concept. We 
 
 
 Each person contributions:
+
 Seamus - interviewed users and tested with other apps
 Matt - interviewed users and gathered further research - tested users with other applications.
 Kahlea - rough low fidelity sketches of the user interface. Potentially explore the idea of changing the platform to a messenger extension rather than a normal application - eliminates the issue of having to add friends onto an external app. 
