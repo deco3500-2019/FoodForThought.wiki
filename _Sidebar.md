@@ -1,6 +1,6 @@
 * [Home](https://github.com/deco3500-2019/FoodForThought/wiki)
-* Summary
-* The Team
-* A3: Concept Proposal
-* Design Process Overview
-* Final Prototype
+* [Summary](https://github.com/deco3500-2019/FoodForThought/wiki/Summary)
+* [The Team](https://github.com/deco3500-2019/FoodForThought/wiki/The-Team)
+* [Concept Proposal](https://github.com/deco3500-2019/FoodForThought/wiki/A3:-Concept-Proposal)
+* [Design Process Overview](https://github.com/deco3500-2019/FoodForThought/wiki/Design-Process-Overview)
+* [Final Prototype](https://github.com/deco3500-2019/FoodForThought/wiki/Final-Prototype)
