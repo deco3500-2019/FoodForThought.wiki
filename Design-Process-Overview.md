@@ -23,11 +23,11 @@ The medium fidelity prototype was developed in Figma. In the prototype, the main
 From the medium fidelity prototype, as this had been continually been refined and iterated over through user research (link to research), the high fidelity prototype begun to be developed. This was done to see if there were any issues with it. If an issue did arise, it was made sure that the high fidelity prototype didn’t encounter the same issue.
 
 
-# The High Fidelity Prototype
+# Phase 4 - High Fidelity Prototype
 The final prototype which was presented in the final showcase took the form of a website that was a standalone application as opposed to the messenger extension made in the medium fidelity. This decision was made purely because of the team’s lack of experience in developing this extension. Thus it was decided that the team would make the website to complement this with another added feature. As user’s (see insights) thought that they had trouble planning what restaurant they would like to go to, the high fidelity prototype would also incorporate a random wheel, which the team came up with after thinking of ways the random restaurant generator could be utilized.
 
-# Promotional Material
+## Promotional Material
 Towards the end of the project, the Final Showcase was approaching where we could exhibit our final prototype and the concept we established and explored. To present the concept and process, we created some Promotional Material (Refer to the [Home](https://github.com/deco3500-2019/FoodForThought/wiki) page to view this material).
 
-# Future Improvements (based off exhibition interactions)
+# Phase 5 - Future Improvements (based off exhibition interactions)
 _What happened in the exhibition and what could be done in the future_
