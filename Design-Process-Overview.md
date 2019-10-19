@@ -2,21 +2,32 @@ how did you tackle this problem? Use images and extended captions to explain the
 
 
 # Phase 1 - Initial Domain Space Development
-At the start of this project, we formed our team and discussed potential areas of interest. From here we decided on exploring the theme of Food in a social context but this concept needed refining. To refine the concept we began conducting more domain research and performed idea brainstorming techniques (Refer to the [Concept Proposal](https://github.com/deco3500-2019/FoodForThought/wiki/A3:-Concept-Proposal) page on further details of this process) to illicit a couple of more refined concepts we wanted to investigate.
+At the start of this project, we formed our team and discussed potential areas of interest. From here we decided on exploring the theme of Food in a social context but this concept needed refining. To refine the concept we began conducting more domain research and performed idea brainstorming techniques (Refer to the [Concept Proposal](https://github.com/deco3500-2019/FoodForThought/wiki/A3:-Concept-Proposal) page on further details of this process) to illicit three more refined concepts we potentially were interested in investigating.
 
-Next, we pitched our proposed concepts to our peers during the workshop class where we gained some feedback on our proposed concepts. This helped us make the decision to combine a few of our ideas to form our main problem space that we were going to explore. We also started to conduct user research with potential users further explore the problem space.
+Next, we pitched our proposed concepts to our peers during the workshop class where we gained some feedback on our proposed concepts. This helped us make the decision to combine a few of our ideas to form our main problem space that we were going to explore (Refer to [Concept Proposal - Design Opportunities](https://github.com/deco3500-2019/FoodForThought/wiki/A3:-Concept-Proposal#design-opportunities)).
 
 > **Problem Space / Concept**: Helping friends reconnect by helping eliminate the tedious decision making process involved in choosing a place to eat
 
-By the end of this phase, we finished writing up a proposal document for our chosen problem space and begun to discuss what really needed to be prototyped first in order for the problem space to be properly defined.
+By the end of this phase, we finished writing up a proposal document for our chosen problem space and begun to discuss what was really needed from the target user group to be able to explore the problem space and properly define it.
 
-# Phase 2 - Medium Fidelity Prototype
+# Phase 2 - Establishing Requirements of Target Users
+Once the concept was established, the team started to establish the main requirements of our target user group. This involved a rigorous user research component which included both interviewing and thus collecting data from users on what they would need for the prototype to be desirable for them to use. Within this also involved some background research on the target audience themselves which we discovered and decided to be anyone who is wanting to catch up with friends they haven’t seen in a while and; a group of people who want to meet up but can’t decide what to do i.e. what restaurant/cuisine they would like to try. (link to insights page) This became the target audience as it was noticed that people aren’t managing their time well and are lacking the social communication that they desire. 
+
+Overall, the main functionality and requirement that users wanted was to eliminate or reduce the decision making aspect of choosing where to eat when going out with friends. From here we started to develop a medium fidelity prototype based off the main functionality that has been established up to this point in the process.
+
+# Phase 3 - Medium Fidelity Prototype
+After establishing requirements for the concept and the user group, the team looked into ways that the concept could be conveyed in a prototype. For instance, one idea was instead of having a stand alone application, we could implement a Facebook Messenger extension. Further research was done on this area of interest to see if it was plausible.
+
+The medium fidelity prototype was developed in Figma. In the prototype, the main idea was a Facebook Messenger extension that it could be a way to try and catch up with a friend and plan a day and what restaurant they wanted to eat at. The prototype can be viewed here ([medium fidelity prototype](https://www.figma.com/file/fp7T36EGjk6fLm43LRwcJjf0/Untitled?node-id=0%3A1)). To aid in what the prototype’s task flow looked like look below (put task flow in). 
+
+From the medium fidelity prototype, as this had been continually been refined and iterated over through user research (link to research), the high fidelity prototype begun to be developed. This was done to see if there were any issues with it. If an issue did arise, it was made sure that the high fidelity prototype didn’t encounter the same issue.
 
 
-
-# The Prototype
-how the prototype came to be
-why it is that way
-
+# The High Fidelity Prototype
+The final prototype which was presented in the final showcase took the form of a website that was a standalone application as opposed to the messenger extension made in the medium fidelity. This decision was made purely because of the team’s lack of experience in developing this extension. Thus it was decided that the team would make the website to complement this with another added feature. As user’s (see insights) thought that they had trouble planning what restaurant they would like to go to, the high fidelity prototype would also incorporate a random wheel, which the team came up with after thinking of ways the random restaurant generator could be utilized.
 
 # Promotional Material
+Towards the end of the project, the Final Showcase was approaching where we could exhibit our final prototype and the concept we established and explored. To present the concept and process, we created some Promotional Material (Refer to the [Home](https://github.com/deco3500-2019/FoodForThought/wiki) page to view this material).
+
+# Future Improvements (based off exhibition interactions)
+_What happened in the exhibition and what could be done in the future_
