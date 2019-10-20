@@ -1,6 +1,3 @@
-how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
-
-
 # Phase 1 - Initial Domain Space Development
 At the start of this project, we formed our team and discussed potential areas of interest. From here we decided on exploring the theme of Food in a social context but this concept needed refining. To refine the concept we began conducting more domain research and performed idea brainstorming techniques (Refer to the [Concept Proposal](https://github.com/deco3500-2019/FoodForThought/wiki/A3:-Concept-Proposal) page on further details of this process) to illicit three more refined concepts we potentially were interested in investigating.
 
