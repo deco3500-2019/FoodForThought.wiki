@@ -23,12 +23,12 @@ As none of these concepts gained traction, the team decided to take an approach 
 
 **Annoying Food Habits:**
 
-![](https://github.com/deco3500-2019/FoodForThought/blob/master/Picture1.png)
+<img src="https://github.com/deco3500-2019/FoodForThought/blob/master/Picture1.png" width=400>
 
 
 **Brownie Tray:**
 
-![](https://github.com/deco3500-2019/FoodForThought/blob/master/Picture2.png)
+<img src="https://github.com/deco3500-2019/FoodForThought/blob/master/Picture2.png" width=400>
 
 
 
