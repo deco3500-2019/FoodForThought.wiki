@@ -20,7 +20,7 @@ After establishing requirements for the concept and the user group, the team loo
 
 The medium fidelity prototype was developed in Figma. In the prototype, the main idea was a Facebook Messenger extension that it could be a way to try and catch up with a friend and plan a day and what restaurant they wanted to eat at. The prototype can be viewed here ([medium fidelity prototype](https://www.figma.com/file/fp7T36EGjk6fLm43LRwcJjf0/Untitled?node-id=0%3A1)). To aid in what the prototype’s task flow looked like look below (put task flow in). 
 
-From the medium fidelity prototype, as this had been continually been refined and iterated over through user research (link to research), the high fidelity prototype begun to be developed. This was done to see if there were any issues with it. If an issue did arise, it was made sure that the high fidelity prototype didn’t encounter the same issue.
+From the medium fidelity prototype, as this had been continually been refined and iterated over through user research, the high fidelity prototype begun to be developed. This was done to see if there were any issues with it. If an issue did arise, it was made sure that the high fidelity prototype didn’t encounter the same issue.
 
 
 # Phase 4 - High Fidelity Prototype
