@@ -1,3 +1,19 @@
+The following insights were derived from interviews with our target user group. The user group consisted of people who desired to catch up with friends who they may not have seen in some time due to having either poor decision making skills (for when deciding where to go to catch up or what to do when catching up) or time management skills.
+
+# The Users
+### User 1
+* A full time university student
+* Rents an appartment with some friends
+* Works part time in retail
+* Enjoys socialising with friends
+* Catches up with friends a couple of times per week
+* Has difficulty catching up with friends when there are geographical constraints
+
+
+# The Insights
+* One user stated that food is good to share with people and they enjoy going out to get food as a social gathering
+* The same user stated that it is difficult to make a decision on where to eat because “there is a lot of back and forth about what to eat; I feel like there are a lot of options and not a lot of options at the same time”
+* A suggestion to help the decision making process when choosing a place to eat, is to have a list of food options in the user's area by category e.g. fast food, café, expensive, cheap, etc.
 * To alter decision making, some people thought more planning and communication between groups is needed. 
 * People also thought that themselves sometimes they don’t have an issue with decision making while they know people that do
 * If in the same location, likely a person will catch up with another friend
