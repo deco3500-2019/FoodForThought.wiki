@@ -13,6 +13,7 @@ Include a list of who did what in the project. 
 * Conducted documentation of the process.
 
 ## Matthew Davenport
+* Contributed to the initial brainstorming of the concept that would explore the chosen domain space.
 * Conducted user research and testing of the prototype to ensure it met user expectations.
 * Created the promotional material for the final showcase of the final prototype.
 
