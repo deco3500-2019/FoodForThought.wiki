@@ -2,13 +2,30 @@ The following insights were derived from interviews with our target user group. 
 
 # The Users
 ### User 1
-* A full time university student
+* Male
+* 23 years old
+* Full time university student
 * Rents an appartment with some friends
 * Works part time in retail
 * Enjoys socialising with friends
 * Catches up with friends a couple of times per week
 * Has difficulty catching up with friends when there are geographical constraints
 
+### User 2
+* Female
+* 18 years old
+* Full time university student
+* Like to socialise with their friends a lot i.e. use social media avenues a lot
+* Manages their time somewhat well i.e. sometimes leave tasks to the last minute
+* Likes a balanced lifestyle between eating in and out of the house
+
+### User 3
+* Male
+* 21 years old
+* Full time university student
+* Decision making skills are quite good but always struggle to decide on the place they would meet someone or do something with them
+* Communication skills lack sometimes
+* Enjoys both eating out and eating in
 
 # The Insights
 * One user stated that food is good to share with people and they enjoy going out to get food as a social gathering
