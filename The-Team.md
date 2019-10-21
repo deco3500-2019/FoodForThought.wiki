@@ -23,4 +23,4 @@ Include a list of who did what in the project. 
 ## Logan Zeng
 * Helped design the user case flows and the expected user experience for the initial concept during the phase of developing the medium fidelity prototype.
 * Developed the final prototype web application of the concept.
-
+<img src="https://github.com/deco3500-2019/FoodForThought/blob/master/Logan.jpg" height=300>
