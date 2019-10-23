@@ -1,5 +1,3 @@
-Include a list of who did what in the project. 
-
 ## Seamus Nash
 * Contributed to the initial brainstorming of the concept that would explore the chosen domain space.
 * Conducted user research and testing so that the prototype was meeting user expectations.
