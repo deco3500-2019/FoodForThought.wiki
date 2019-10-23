@@ -5,6 +5,6 @@
 * [Concept Proposal](https://github.com/deco3500-2019/FoodForThought/wiki/A3:-Concept-Proposal)
 * [Initial Designs](https://github.com/deco3500-2019/FoodForThought/wiki/Initial-Designs)
 * [User Interview Insights](https://github.com/deco3500-2019/FoodForThought/wiki/User-Interview-Insights)
+* [Final Prototype](https://github.com/deco3500-2019/FoodForThought/wiki/Final-Prototype)
 * [Testing Plan High Fidelity Prototype](https://github.com/deco3500-2019/FoodForThought/wiki/Testing-Plan-High-Fidelity-Prototype)
 * [User Testing Results](https://github.com/deco3500-2019/FoodForThought/wiki/Results-of-Testing-High-Fidelity-Prototype)
-* [Final Prototype](https://github.com/deco3500-2019/FoodForThought/wiki/Final-Prototype)
