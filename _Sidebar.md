@@ -8,3 +8,4 @@
 * [Final Prototype](https://github.com/deco3500-2019/FoodForThought/wiki/Final-Prototype)
 * [User Testing Protocol - High Fidelity Prototype](https://github.com/deco3500-2019/FoodForThought/wiki/User-Testing-Protocol---High-Fidelity-Prototype)
 * [User Testing Results](https://github.com/deco3500-2019/FoodForThought/wiki/Results-of-Testing-High-Fidelity-Prototype)
+* [Showcase and Promotional Material] (https://github.com/deco3500-2019/FoodForThought/wiki/Showcase-and-Promotional-Material)
