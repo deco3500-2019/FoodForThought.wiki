@@ -20,3 +20,4 @@ These statements are:
 10. I needed to learn a lot of things before I could get going with this system.
 
 Below is a box and whisker plot of all the average responses to each statement
+<img src="https://github.com/deco3500-2019/FoodForThought/blob/master/sus%20graph%20per%20question.png" width="800px">
