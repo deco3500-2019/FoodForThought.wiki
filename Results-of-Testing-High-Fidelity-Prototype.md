@@ -26,3 +26,6 @@ response is bad
 
 Below is a box and whisker plot of all the average responses to each statement
 <img src="https://github.com/deco3500-2019/FoodForThought/blob/master/sus%20graph%20per%20question.png" width="800px">
+
+
+<img src="https://github.com/deco3500-2019/FoodForThought/blob/master/sus%20graph.png" width="800px">
