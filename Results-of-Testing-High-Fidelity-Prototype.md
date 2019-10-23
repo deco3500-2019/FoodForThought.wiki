@@ -19,4 +19,4 @@ These statements are:
 9. I felt very confident using the system.
 10. I needed to learn a lot of things before I could get going with this system.
 
-Below is a graph of all the average responses to each statement
+Below is a box and whisker plot of all the average responses to each statement
