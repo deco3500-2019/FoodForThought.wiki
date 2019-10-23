@@ -5,6 +5,8 @@ Next, we pitched our proposed concepts to our peers during the workshop class wh
 
 > **Problem Space / Concept**: Helping friends reconnect by helping eliminate the tedious decision making process involved in choosing a place to eat
 
+The concept itself incorporates a social aspect of computing as it aims to get people to go out and interact with each other through the medium of food. 
+
 By the end of this phase, we finished writing up a proposal document for our chosen problem space and begun to discuss what was really needed from the target user group to be able to explore the problem space and properly define it.
 
 # Phase 2 - Establishing Requirements of Target Users
