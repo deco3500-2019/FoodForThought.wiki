@@ -27,8 +27,9 @@ response is bad
 Below are the responses from users that were gathered in the testing session. From these results, this indicated that the application was usable and people didn't have much trouble using it. 
 <img src="https://github.com/deco3500-2019/FoodForThought/blob/master/sus.png" width="800px">
 
-Below is a box and whisker plot of all the average responses to each statement. 
+Below is a box and whisker plot of all the average responses to each statement. This 
 <img src="https://github.com/deco3500-2019/FoodForThought/blob/master/sus%20graph%20per%20question.png" width="800px">
 
+Below is the box and whisker plot for the average percentage of responses form each respondent. As an average SUS score of 68 is considered a good score, the average score for this SUS is 88% which is very good. 
 
 <img src="https://github.com/deco3500-2019/FoodForThought/blob/master/sus%20graph.png" width="800px">
