@@ -4,7 +4,7 @@ Determining the usability of your system or website using an average is not good
 people may be giving it a very different rating to what the majority of people are. It’s important you are
 aware of this so that you can ensure that problems with your site are fixed.
 
-The System Usability Scale (SUS) does this by giving users ten basic statements to do with the application and users put in their response rated 1 - 5 with 5 being strongly agree and 1 being strongly disagree. T
+The System Usability Scale (SUS) does this by giving users ten basic statements to do with the application and users put in their response rated 1 - 5 with 5 being strongly agree and 1 being strongly disagree. 
 
 These statements are:
 
