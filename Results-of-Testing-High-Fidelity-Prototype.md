@@ -19,5 +19,10 @@ These statements are:
 9. I felt very confident using the system.
 10. I needed to learn a lot of things before I could get going with this system.
 
+Questions numbered with an odd number are rated normally so that strongly agree as a
+response is good
+Questions numbered with an even number are reverse rated so that strongly agree as a
+response is bad
+
 Below is a box and whisker plot of all the average responses to each statement
 <img src="https://github.com/deco3500-2019/FoodForThought/blob/master/sus%20graph%20per%20question.png" width="800px">
