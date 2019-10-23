@@ -3,3 +3,20 @@
 Determining the usability of your system or website using an average is not good. It ignores that some
 people may be giving it a very different rating to what the majority of people are. It’s important you are
 aware of this so that you can ensure that problems with your site are fixed.
+
+The System Usability Scale (SUS) does this by giving users ten basic statements to do with the application and users put in their response rated 1 - 5 with 5 being strongly agree and 1 being strongly disagree. T
+
+These statements are:
+
+1. I think that I would like to use this system frequently.
+2. I found the system unnecessarily complex.
+3. I thought the system was easy to use.
+4. I think that I would need the support of a technical person to be able to use this system.
+5. I found the various functions in this system were well integrated.
+6. I thought there was too much inconsistency in this system.
+7. I would imagine that most people would learn to use this system very quickly.
+8. I found the system very cumbersome to use.
+9. I felt very confident using the system.
+10. I needed to learn a lot of things before I could get going with this system.
+
+Below is a graph of all the average responses to each statement
