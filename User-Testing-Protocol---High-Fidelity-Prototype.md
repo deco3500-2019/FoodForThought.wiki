@@ -14,7 +14,7 @@ The following goals for this testing round are to see the user look into the:
 # Introduction and Instructions
 The tester will give a brief introduction of the application and its context in relation to the problem being investigated. After doing this, the tester will give the participant the task to get them to make a plan with a friend using the application.
 
-#Limitations
+# Limitations
 As the application was quite simple, and provided the user was already informed on a scenario, it was difficult to conduct many other testing techniques other than a SUS evaluation. Heuristic, TAM and a walk-through would have been yielded the same results, with SUS providing the most accurate results overall.
 
 # SUS
