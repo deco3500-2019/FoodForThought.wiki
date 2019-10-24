@@ -30,6 +30,6 @@ Below are the responses from users that were gathered in the testing session. Fr
 Below is a box and whisker plot of all the average responses to each statement. From statement 7, everyone answered the same response so the box is skewed. Overall, some strong responses indicate that the application is a system people would use without any major issues
 <img src="https://github.com/deco3500-2019/FoodForThought/blob/master/sus%20graph%20per%20question.png" width="800px">
 
-Below is the box and whisker plot for the average percentage of responses form each respondent. As an average SUS score of 68 is considered a good score, the average score for this SUS is 88% which is very good. 
+Below is the box and whisker plot for the average percentage of responses form each respondent. As an average SUS score of 68 is considered a good score, the average score for this SUS is 88% which is very good. With areas we know where there is room for improvement and features that weren't able to be implemented, we believe this application could be successful. It applies fundamental social and mobile computing theory, as well as provides an accessible mean to catch-up with friends. 
 
 <img src="https://github.com/deco3500-2019/FoodForThought/blob/master/sus%20graph.png" width="800px">
