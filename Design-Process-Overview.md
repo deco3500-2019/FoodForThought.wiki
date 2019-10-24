@@ -29,7 +29,7 @@ The final prototype which was presented in the final showcase took the form of a
 
 
 ## Promotional Material
-Towards the end of the project, the Final Showcase was approaching where we could exhibit our final prototype and the concept we established and explored. To present the concept and process, we created some Promotional Material (Refer to the [Home](https://github.com/deco3500-2019/FoodForThought/wiki) page to view this material).
+Towards the end of the project, the Final Showcase was approaching where we could exhibit our final prototype and the concept we established and explored. To present the concept and process, we created some Promotional Material (Refer to the [Showcase and Promotional Material](https://github.com/deco3500-2019/FoodForThought/wiki/Showcase-and-Promotional-Material) page to view this material).
 
 # Phase 5 - Future Improvements
 From the exhibition interactions, positive user feedback was given and from the given [SUS Results](https://github.com/deco3500-2019/FoodForThought/wiki/Results-of-Testing-High-Fidelity-Prototype) it was indicated that the application was usable. For the future, the next step would be to refine the restaurant randomiser wheel to accomodate for dietary requirements and what food users like. Another improvement would be to link the location of the restaurant to the user so that they know exactly where it is. Finally, the main improvement for the application moving forward would be to initiate the conversation between user's i.e. implement the Facebook messenger extension
